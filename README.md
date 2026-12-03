@@ -21,7 +21,7 @@
 <code><img height="50" src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/frameworks/react.svg"></code>
 
 ## Record
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JaylonGu)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=JaylonGu)
 
 <!--START_SECTION:waka-->
 
